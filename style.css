@@ -39,8 +39,16 @@ nav a:hover{color:var(--text);border-color:var(--accent)}
 .button.small{padding:11px 18px;font-size:14px;white-space:nowrap}
 .link{font-weight:600;text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:2px}
 
-/* Hero */
-.hero{padding:84px 0 70px;max-width:900px}
+/* Hero med gradert fasadebilde: svart-hvitt, varm og litt falmet */
+.hero-wrap{position:relative;isolation:isolate;overflow:hidden;background:var(--bg)}
+.hero-wrap:before{content:"";position:absolute;inset:0;z-index:-2;background:url("/images/hero-oslo.jpg") center 10%/cover no-repeat;
+  filter:grayscale(1) sepia(.4) contrast(1.08) brightness(.78)}
+.hero-wrap:after{content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    linear-gradient(90deg,rgba(7,41,44,.94) 0%,rgba(7,41,44,.74) 40%,rgba(7,41,44,.22) 100%),
+    linear-gradient(180deg,rgba(7,41,44,0) 62%,var(--bg) 100%),
+    radial-gradient(ellipse at 70% 40%,rgba(0,0,0,0) 35%,rgba(0,0,0,.45) 100%)}
+.hero{padding:110px 0 120px;max-width:900px}
 .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--teal);margin:0 0 18px}
 h1{font-size:clamp(40px,6.4vw,76px);line-height:1;letter-spacing:-.04em;font-weight:800;margin:0 0 24px}
 h1 .dot{color:var(--accent)}
@@ -119,7 +127,8 @@ footer a{color:var(--muted)}
 @media(max-width:640px){
   .brand small{display:none}
   section{padding:56px 0}
-  .hero{padding:52px 0 44px}
+  .hero{padding:64px 0 76px}
+  .hero-wrap:after{background:linear-gradient(180deg,rgba(7,41,44,.9) 0%,rgba(7,41,44,.72) 55%,var(--bg) 100%)}
   .intro{font-size:18px}
   .jobs{grid-template-columns:1fr}
   .team-drop summary{padding:18px}
