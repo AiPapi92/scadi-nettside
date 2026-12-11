@@ -59,9 +59,8 @@ h1{font-size:clamp(46px,7.4vw,92px);line-height:.98;letter-spacing:-.045em;font-
 h1 .dot{color:var(--accent)}
 .intro{max-width:620px;margin:0 auto;color:var(--muted);font-size:20px;line-height:1.6}
 .hero-actions{display:flex;gap:28px;align-items:center;justify-content:center;margin-top:36px;flex-wrap:wrap}
-.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:44px 0 0;padding:0;list-style:none}
-.chips a{display:inline-block;padding:10px 18px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:15px;color:#d8ebec;background:var(--panel)}
-.chips a:hover{border-color:var(--accent);color:var(--text)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0 0;padding:0;list-style:none}
+.chips span{display:inline-block;padding:10px 18px;border:1px solid var(--line);border-radius:999px;font-size:15px;color:#d8ebec;background:var(--panel)}
 
 /* Seksjoner */
 section{padding:92px 0}
@@ -108,15 +107,6 @@ h2.big{font-size:clamp(34px,4.6vw,56px);line-height:1.04;letter-spacing:-.035em;
 .steps h3{font-size:22px;letter-spacing:-.015em;margin:8px 0 6px}
 .steps p{margin:0;color:var(--muted)}
 
-/* Kontakt */
-.contact-box{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:56px}
-.contact-box p{color:var(--muted)}
-.contact-box .mail{display:inline-block;margin-top:6px;font-size:20px;font-weight:700;text-decoration:none;border-bottom:2px solid var(--accent)}
-.direct{display:grid;gap:12px}
-.direct a{display:flex;justify-content:space-between;gap:18px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;text-decoration:none;background:var(--panel-2)}
-.direct a:hover{border-color:var(--accent)}
-.direct small{color:var(--muted)}
-.mail-note{font-size:13px}
 
 /* Bunn */
 footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);font-size:14px}
@@ -131,7 +121,6 @@ footer a{color:var(--muted)}
   nav{display:none}
   .header-actions{margin-left:auto}
   .team,.services{grid-template-columns:1fr}
-  .contact-box{grid-template-columns:1fr;gap:30px;padding:38px 28px}
 }
 @media(max-width:720px){
   section{padding:64px 0}
@@ -148,4 +137,68 @@ footer a{color:var(--muted)}
   .steps{grid-template-columns:1fr}
   .steps div,.steps div+div{padding:22px 0;border-left:0;border-bottom:1px solid var(--line)}
   footer span{margin-left:0;width:100%}
+}
+
+/* --- B2B: målgruppe, tillitsfelt, rørlegger, kontaktveier --- */
+.audience-label{font-family:var(--mono);font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted);margin:46px 0 0}
+.star{color:var(--accent)}
+
+.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--panel)}
+.trust-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
+.trust-grid li{padding:26px 24px;display:flex;align-items:center;gap:16px}
+.trust-grid li+li{border-left:1px solid var(--line)}
+.trust-grid b{font-size:30px;letter-spacing:-.03em;line-height:1;white-space:nowrap}
+.trust-grid span{color:var(--muted);font-size:14px;line-height:1.35}
+
+.inline-rating{font-weight:600;color:var(--brand-teal);text-decoration:none;border-bottom:1px solid var(--paper-line)}
+.inline-rating:hover{border-color:var(--accent)}
+.inline-rating .star{color:var(--accent)}
+
+.rorlegger{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:start;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:56px}
+.ror-main .lead{margin-bottom:26px}
+.ror-list{list-style:none;margin:0 0 22px;padding:0}
+.ror-list li{position:relative;padding:11px 0 11px 30px;border-top:1px solid var(--line);color:#e6f2f3}
+.ror-list li:last-child{border-bottom:1px solid var(--line)}
+.ror-list li:before{content:"";position:absolute;left:2px;top:18px;width:11px;height:6px;border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg)}
+.hours{color:var(--muted);margin:0 0 4px}
+.hours b{color:var(--text)}
+.ror-proof{display:grid;gap:16px}
+.rating-card{background:var(--panel-2);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.rating-top{display:flex;align-items:center;gap:20px}
+.rating-num{font-size:64px;font-weight:800;letter-spacing:-.05em;line-height:1}
+.stars{color:var(--accent);font-size:22px;letter-spacing:3px;line-height:1}
+.rating-sub{margin:6px 0 0;color:var(--muted);font-size:14px}
+.rating-link{display:inline-block;margin-top:18px;font-weight:600;text-decoration:none;border-bottom:2px solid var(--accent)}
+.quote{margin:0;padding:20px 22px;border-left:3px solid var(--accent);background:rgba(255,255,255,.04);border-radius:0 12px 12px 0}
+.quote blockquote{margin:0;font-size:17px;line-height:1.5}
+.quote figcaption{margin-top:8px;font-size:13px;color:var(--muted)}
+.proof-note{font-size:12px;color:var(--muted);margin:0}
+
+.button.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.button.ghost:hover{border-color:var(--accent);filter:none}
+.paths{display:grid;grid-template-columns:1.15fr 1fr;gap:24px}
+.path{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:34px;display:flex;flex-direction:column}
+.path-b2b{background:var(--panel-2);border-color:var(--accent)}
+.path h3{font-size:30px;letter-spacing:-.025em;margin:2px 0 8px}
+.path p{color:var(--muted)}
+.path .button{margin-top:4px}
+.phone{margin-top:auto;display:flex;justify-content:space-between;gap:18px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;text-decoration:none;background:rgba(7,41,44,.35)}
+.phone:hover{border-color:var(--accent)}
+.phone small{display:block;color:var(--muted);font-size:13px}
+.mail-note{margin-top:22px;font-size:14px;color:var(--muted)}
+.mail-note a{color:var(--text)}
+
+@media(max-width:980px){
+  .trust-grid{grid-template-columns:1fr 1fr}
+  .trust-grid li:nth-child(3){border-left:0}
+  .trust-grid li:nth-child(n+3){border-top:1px solid var(--line)}
+  .rorlegger{grid-template-columns:1fr;gap:34px;padding:38px 28px}
+  .paths{grid-template-columns:1fr}
+}
+@media(max-width:720px){
+  .trust-grid li{padding:20px 14px;flex-direction:column;align-items:flex-start;gap:6px}
+  .trust-grid b{font-size:26px}
+  .rorlegger{padding:28px 22px}
+  .rating-num{font-size:52px}
+  .path{padding:26px}
 }
